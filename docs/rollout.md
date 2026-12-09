@@ -53,8 +53,6 @@ bun plugins/skillpack-admin/scripts/machine-audit.mjs \
   and portable references.
 - Target repository: commands, gates, delivery policy, app-specific verifier,
   and repository-only domain knowledge.
-- Local efficiency: machine resource scheduling, capability lanes,
-  validation receipts, worktree custody, and throughput telemetry.
 - Host marketplace: installation state and version selection.
 
 This split preserves useful agent fan-out and repository gates while removing

@@ -42,10 +42,9 @@ the complete tree converges.
 ## host scheduling boundary
 
 This protocol schedules people and reasoning, not machine resources. If the
-target instructions require `host-run`, resolve and invoke that documented
-wrapper with the complete unchanged child command and correct lane. Do not run
-the child directly after a host-access failure, add an unconditional approval,
-or weaken a repository scheduler nested below it.
+target instructions name a command wrapper or scheduler, invoke it with the
+complete unchanged child command. Do not add an unconditional approval or
+weaken a repository scheduler nested below it.
 
 ## Final integration
 

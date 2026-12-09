@@ -330,20 +330,6 @@
       "localPaths": [
         "plugins/semantic-algos/skills/sem-run"
       ]
-    },
-    {
-      "name": "local-efficiency",
-      "classification": "original",
-      "localPaths": [
-        "plugins/local-efficiency"
-      ]
-    },
-    {
-      "name": "disk-reclaim",
-      "classification": "original",
-      "localPaths": [
-        "plugins/local-efficiency/skills/disk-reclaim"
-      ]
     }
   ]
 }

@@ -517,39 +517,6 @@
         "dp-solve",
         "phase-orchestrator"
       ]
-    },
-    {
-      "name": "local-efficiency",
-      "plugin": "local-efficiency",
-      "owner": "Hraness-machine baseline, capability-lane scheduling, telemetry, and local maintenance commands.",
-      "positive": [
-        "install or audit the local agent baseline on a Hraness machine",
-        "schedule, reclaim, or recover local agent resources"
-      ],
-      "negative": [
-        "answer a question about repository code",
-        "deliver a multi-phase product change"
-      ],
-      "adjacent": [
-        "skillpack-admin",
-        "disk-reclaim"
-      ]
-    },
-    {
-      "name": "disk-reclaim",
-      "plugin": "local-efficiency",
-      "owner": "Node disk cleanup with oh-router reclaim.",
-      "positive": [
-        "preview or run disk reclaim on a node",
-        "explain why free disk space dropped and what cleanup can recover"
-      ],
-      "negative": [
-        "remove one approved Git worktree by exact path",
-        "sync or delete agent session transcripts"
-      ],
-      "adjacent": [
-        "local-efficiency"
-      ]
     }
   ]
 }
