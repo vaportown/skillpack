@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09
+
+- Removed the `local-efficiency` plugin and its `disk-reclaim` skill. Its `host-run`, `hra-chrome`, `hra-port` and `hra-disk-guard` commands, and the bootstrap that installed global agent rules, are retired along with the Oh launcher they worked with. Vapor replaces them. This pack no longer installs or updates them, and copies already installed are left in place.
+- `code-orchestrator` no longer names `host-run` in its scheduling boundary.
+
 ## local-efficiency 0.19.2 - 2026-12-03
 
 - Canceling a UI test while the fallback scheduler checks desktop availability now stops it on both Macs. The scheduler releases the desktop for the next command.

@@ -2,17 +2,15 @@
 
 [![skills.sh](https://skills.sh/b/hraness/skillpack)](https://skills.sh/hraness/skillpack)
 
-Hraness Agent Skills is a public collection of 35 workflows for AI coding
-agents, in five packs. The four portable packs contain 33 workflows;
-`local-efficiency` adds two for Hraness development machines.
+Hraness Agent Skills is a public collection of 33 workflows for AI coding
+agents, in four packs.
 Eleven cover work in one repository: mapping it,
 explaining how code behaves, assessing a change, writing tests, measuring
 performance, updating docs, and refactoring without changing behavior. Two
 plan multi-phase work and carry it out with independent review of each phase.
 Nineteen come from Rob Cheung’s Semantic Algos: 16 named reasoning methods and
 three skills that compile, run, and present Sem computations. One manages
-installed copies of this pack. Two manage local scheduling and disk reclaim
-on Hraness development machines. Every skill’s source is in this repository. Install only the packs you need, in the agent host you already use.
+installed copies of this pack. Every skill’s source is in this repository. Install only the packs you need, in the agent host you already use.
 
 You don’t need a Hraness account, app, or service to use these skills.
 
@@ -64,7 +62,6 @@ request → one skill → its SKILL.md → your repository's commands and checks
 | [`code-orchestrator`](plugins/code-orchestrator) | Writing or carrying out a plan with several phases | A dependency-ordered plan, or delivery phase by phase with review | Host scheduling, CI policy, or ordinary single-task coding |
 | [`semantic-algos`](plugins/semantic-algos) | Reasoning methods from Rob Cheung’s work, meant to run only when you name them | The output of one named method, or a Sem computation you can inspect | Ordinary coding tasks or repository delivery |
 | [`skillpack-admin`](plugins/skillpack-admin) | Auditing, adopting, checking drift in, or repairing installed copies of this pack | A read-only inventory or an adoption preview; a changed copy is overwritten only by a repair, which backs it up first | Product coding or compute scheduling |
-| [`local-efficiency`](plugins/local-efficiency) | Scheduling heavy commands, browser sessions, and machine maintenance on Hraness development machines | A managed local baseline: scheduled lanes, aligned agent guidance, and reclaimable resources | Repository analysis, product coding, or hosts without Hraness conventions |
 
 ## How it compares
 
